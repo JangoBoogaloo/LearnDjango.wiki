@@ -20,7 +20,7 @@ for x in list1:
 ```
 
 
-### Tuples
+### Tuple
 ```Python
 my_tuple = (1, "strings", 4, 5, 4, True)
 print(type(my_tuple))
@@ -30,4 +30,11 @@ print(my_tuple.count(4))
 **Tuple is Immutable**
 ```Python
 my_tuple[2] = 3 # this is wrong and throw error
+```
+
+### Set
+* Can not have duplicate
+```Python
+set1 = {1,2,3,4,5}
+print(set1)
 ```
