@@ -18,3 +18,12 @@ del list1[2] #delete item at index 2
 for x in list1:
     print(x)
 ```
+
+
+### Tuples
+```Python
+my_tuple = (1, "strings", 4, 5, 4, True)
+print(type(my_tuple))
+print(my_tuple.count(True))
+print(my_tuple.count(4))
+```
