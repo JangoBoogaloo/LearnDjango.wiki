@@ -43,3 +43,18 @@ print(set1 & set2) #4, 5
 print(set1 - set2) #1, 2, 3
 print(set1 ^ set2) #1, 2, 3, 6, 7, 8
 ```
+
+### Dictionary
+```Python
+sample_dict = {1: "coffee", 3: "milk"}
+sample_dict[2] = "tea"
+del sample_dict[1]
+print(type(sample_dict))
+print(sample_dict)
+
+for key, val in sample_dict.items():
+    print(f"{key}: {val}")
+
+set1 = set()
+print(type(set1))
+```
