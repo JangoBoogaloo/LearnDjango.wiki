@@ -6,8 +6,12 @@
 
 Print List
 ```Python
+list1 = [1,2,3,4,5]
 print(*list1)
 print(list1, sep = " ")
 list1.insert(index, data)
 list1.append(data)
+list1.extend(list2)
+list1.pop(index) //remove and return at index
+del list1[2] //delete item at index 2
 ```
