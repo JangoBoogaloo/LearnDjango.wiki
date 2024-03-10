@@ -58,3 +58,24 @@ for key, val in sample_dict.items():
 set1 = set()
 print(type(set1))
 ```
+
+### args and kwargs
+* args: **non-keyword arguments**
+```Python
+def sum(*args):
+    sum = 0
+    for x in args:
+        sum += x
+    return sum
+print(sum(1,2,3,4,5))
+```
+
+* kwargs: **keyword arguments**
+```Python
+def sum(**kwargs):
+    sum = 0
+    for k,v in kwargs.items():
+        sum += v
+    return sum
+print(sum(a=1,b=2,c=3,d=4,e=5))
+```
