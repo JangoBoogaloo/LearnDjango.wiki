@@ -27,3 +27,7 @@ print(type(my_tuple))
 print(my_tuple.count(True))
 print(my_tuple.count(4))
 ```
+**Tuple is Immutable**
+```Python
+my_tuple[2] = 3 # this is wrong and throw error
+```
