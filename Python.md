@@ -105,3 +105,9 @@ newData = list(map(increase_one, datalist))
 print(newData)
 
 ```
+
+## [Filter](https://docs.python.org/3/library/functions.html#filter)
+
+```Python
+```
+
