@@ -107,7 +107,16 @@ print(newData)
 ```
 
 ## [Filter](https://docs.python.org/3/library/functions.html#filter)
-
+**If function is None, the identity function is assumed, that is, all elements of iterable that are false are removed.**
 ```Python
+datalist = [-1, 2, -3, 4, -5]
+
+def positive(data):
+    if data > 0:
+       return data
+
+newData = list(filter(positive, datalist))
+
+print(newData)
 ```
 
