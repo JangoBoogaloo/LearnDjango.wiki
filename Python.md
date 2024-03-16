@@ -85,7 +85,7 @@ print(sum(a=1,b=2,c=3,d=4,e=5))
 ## [Slice](https://docs.python.org/3/library/functions.html#slice)
 
 ```Python
-# str[start: stop: step]
+# [start: stop: step]
 txt = "abcdefg"
 reverse_txt = txt[::-1]
 print(reverse_txt)
