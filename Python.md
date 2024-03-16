@@ -92,7 +92,16 @@ print(reverse_txt)
 
 ```
 
-## Map
+## [Map](https://docs.python.org/3/library/functions.html#map)
 
 ```Python
+datalist = [1, 2, 3, 4, 5]
+
+def increase_one(data):
+    return data + 1
+
+newData = list(map(increase_one, datalist))
+
+print(newData)
+
 ```
