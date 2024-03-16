@@ -82,7 +82,7 @@ print(sum(a=1,b=2,c=3,d=4,e=5))
 
 ## Function
 
-## [Slice](https://docs.python.org/3/library/functions.html#slice)
+### [Slice](https://docs.python.org/3/library/functions.html#slice)
 
 ```Python
 # [start: stop: step]
@@ -92,7 +92,7 @@ print(reverse_txt)
 
 ```
 
-## [Map](https://docs.python.org/3/library/functions.html#map)
+### [Map](https://docs.python.org/3/library/functions.html#map)
 
 ```Python
 datalist = [1, 2, 3, 4, 5]
@@ -106,7 +106,7 @@ print(newData)
 
 ```
 
-## [Filter](https://docs.python.org/3/library/functions.html#filter)
+### [Filter](https://docs.python.org/3/library/functions.html#filter)
 **If function is None, the identity function is assumed, that is, all elements of iterable that are false are removed.**
 ```Python
 datalist = [-1, 2, -3, 4, -5]
