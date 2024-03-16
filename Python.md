@@ -82,7 +82,7 @@ print(sum(a=1,b=2,c=3,d=4,e=5))
 
 ## Function
 
-## Slice
+## [Slice](https://docs.python.org/3/library/functions.html#slice)
 
 ```Python
 # str[start: stop: step]
