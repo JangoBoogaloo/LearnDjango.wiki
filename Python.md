@@ -79,3 +79,15 @@ def sum(**kwargs):
     return sum
 print(sum(a=1,b=2,c=3,d=4,e=5))
 ```
+
+## Function
+
+## Slice
+
+```Python
+# str[start: stop: step]
+txt = "abcdefg"
+reverse_txt = txt[::-1]
+print(reverse_txt)
+
+```
