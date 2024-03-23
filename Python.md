@@ -123,3 +123,13 @@ print(newData)
 ## OOP
 
 ### [Abstract Base Classes](https://docs.python.org/3/library/abc.html)
+
+## Scope LEGB
+
+### Local
+
+### Enclosed
+
+### Global
+
+### Built-in
