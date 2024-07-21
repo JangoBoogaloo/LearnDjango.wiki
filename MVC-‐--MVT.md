@@ -19,7 +19,12 @@
 Data
 
 ## View
-Similar to controller
+* Processing logic. 
+* take user request and interact with models to perform CRUD.
+
+
+## URL dispatcher
+Equivalent to MVC controller. Define URL patterns.
 
 ## Template
 Presentation layer
