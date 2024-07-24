@@ -38,3 +38,8 @@ Content-Type: text/html
 * 301: Permanently
 
 Web browser will automatically make another request to redirect path
+
+#### Client Error
+* 400 Bad request
+* 401 Unauthorized
+* 403 Forbidden
