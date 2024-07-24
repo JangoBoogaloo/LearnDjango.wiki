@@ -7,3 +7,8 @@ Accept-Language: en
 
 * Method: `GET`
 * Path: `/`
+* Headers
+```HTTP
+Host: developer.mozilla.org
+Accept-Language: en
+```
