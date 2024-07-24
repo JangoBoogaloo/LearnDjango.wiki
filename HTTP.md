@@ -37,7 +37,7 @@ Content-Type: text/html
 * 302: Temporary Redirect
 * 301: Permanently
 
-Web browser will automatically make another request to redirect path
+Web browser will automatically make another request to the redirect path
 
 #### Client Error
 * 400 Bad request
