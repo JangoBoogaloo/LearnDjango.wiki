@@ -12,3 +12,15 @@ Accept-Language: en
 Host: developer.mozilla.org
 Accept-Language: en
 ```
+
+## Sample Response
+```HTTP
+HTTP/1.1 200 OK
+Date: xxxxx
+Server: Apache
+Last-Modified: yyyyy
+ETag: "xlkdaslfkjalsdfkl"
+Accept-Ranges: bytes
+Content-Length: 29769
+Content-Type: text/html
+```
