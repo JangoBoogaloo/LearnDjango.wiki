@@ -18,3 +18,8 @@ Country or category of your org
 * .com: commercial
 * .org: organization
 * .ca: Country
+
+## File Path
+`www.littlelemon.ca/a/b/c/d/`
+
+Path is `a/b/c/d/` and file should be in that path in remote server.
