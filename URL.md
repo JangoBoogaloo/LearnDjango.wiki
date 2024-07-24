@@ -23,3 +23,8 @@ Country or category of your org
 `www.littlelemon.ca/a/b/c/d/`
 
 Path is `a/b/c/d/` and file should be in that path in remote server.
+
+### Query strings
+`www.littlelemon.com/menu/?year=2022&menu=summer`
+
+`?year=2022&menu=summer`
