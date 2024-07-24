@@ -1,4 +1,6 @@
 ## Path Parameters
+http://example.com/customer/5
+
 `url.py`
 ```Python
 path('getuser/<name>/<id>', views.pathview, name='pathview'), 
