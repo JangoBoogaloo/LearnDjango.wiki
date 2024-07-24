@@ -33,3 +33,8 @@ Content-Type: text/html
 
 #### Redirection
 ![image](https://github.com/user-attachments/assets/9c987891-4a9f-4277-9f1d-cd89d6da4718)
+
+* 302: Temporary Redirect
+* 301: Permanently
+
+Web browser will automatically make another request to redirect path
