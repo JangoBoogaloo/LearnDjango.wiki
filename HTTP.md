@@ -29,3 +29,7 @@ Content-Type: text/html
 
 ### Status Code Range
 ![image](https://github.com/user-attachments/assets/567d9709-9658-4e00-af22-f0cd3324161b)
+
+
+#### Redirection
+![image](https://github.com/user-attachments/assets/9c987891-4a9f-4277-9f1d-cd89d6da4718)
