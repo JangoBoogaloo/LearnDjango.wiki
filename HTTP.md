@@ -24,3 +24,5 @@ Accept-Ranges: bytes
 Content-Length: 29769
 Content-Type: text/html
 ```
+
+* Status Code: 200, Status Message Ok
