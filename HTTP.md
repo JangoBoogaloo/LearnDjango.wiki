@@ -26,3 +26,6 @@ Content-Type: text/html
 ```
 
 * Status Code: 200, Status Message: OK
+
+### Status Code Range
+![image](https://github.com/user-attachments/assets/567d9709-9658-4e00-af22-f0cd3324161b)
