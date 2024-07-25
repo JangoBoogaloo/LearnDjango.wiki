@@ -40,3 +40,47 @@ def qryview(request):
     id = request.GET['id'] 
     return HttpResponse("Name:{} UserID:{}".format(name, id))
 ```
+
+## Body Parameter
+Send an HTML form to URL using `POST` method. 
+
+⭐`POST` method is a more secure way of sending data than `GET` because data is not revealed in URL
+
+### Code
+
+#### First Give User Form
+```HTML
+<form action="/myapp/getform/" method="POST"> 
+    {% csrf_token %} 
+    <p>Name: <input type="text" name="id"></p> 
+    <p>UserID :<input type="name" name="name"></p> 
+    <input type="submit"> 
+</form> 
+```
+❓The `{% csrf_token %}` tag is necessary to prevent cross-site forgery attacks.
+
+`views.py`
+```Python
+def showform(request): 
+    return render(request, "form.html") 
+```
+
+`url.py`
+```Python
+path("showform/", views.showform, name="showform")
+```
+
+#### Receive Form from user and process parameter
+`url.py`
+```Python
+path("getform/", views.getform, name='getform')
+```
+
+`views.py`
+```Python
+def getform(request): 
+    if request.method == "POST": 
+        id=request.POST['id'] 
+        name=request.POST['name'] 
+    return HttpResponse("Name:{} UserID:{}".format(name, id)) 
+```
