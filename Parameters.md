@@ -57,7 +57,7 @@ Send an HTML form to URL using `POST` method.
     <input type="submit"> 
 </form> 
 ```
-❓The `{% csrf_token %}` tag is necessary to prevent cross-site forgery attacks.
+❓The `{% csrf_token %}` tag is necessary to prevent [cross-site forgery attacks](https://github.com/JangoBoogaloo/LearnDjango/issues/3).
 
 `views.py`
 ```Python
