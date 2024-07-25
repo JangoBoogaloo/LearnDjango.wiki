@@ -1,9 +1,10 @@
-## Path Parameters
+## Path Parameter
 http://example.com/customer/5
 
+### Code
 `url.py`
 ```Python
-path('getuser/<name>/<id>', views.pathview, name='pathview'), 
+path('getuser/<name>/<id>', views.pathview, name='pathview')
 ```
 
 `views.py`
@@ -22,3 +23,20 @@ The URL pattern treats the identifiers in angular brackets (<..>) as the path pa
 * `slug` - Matches any slug string consisting of ASCII letters or numbers, including the hyphen and underscore characters.
 * `uuid` - Matches a formatted UUID.  For example: 075194d3-6885-417e-a8a8-6c931e272f00 and returns a UUID instance.
 * `path` - Matches any non-empty string and **includes** the path separator, '/'. 
+
+## Query Parameter
+http://localhost:8000/getuser/?name=John&id=1
+
+### Code
+`url.py`
+```Python
+path('getuser/', views.qryview, name='qryview')
+```
+
+`views.py`
+```Python
+def qryview(request): 
+    name = request.GET['name'] 
+    id = request.GET['id'] 
+    return HttpResponse("Name:{} UserID:{}".format(name, id))
+```
