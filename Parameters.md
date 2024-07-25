@@ -21,7 +21,7 @@ The URL pattern treats the identifiers in angular brackets (<..>) as the path pa
 * `str` - Matches any non-empty string and **excludes** the path separator, '/'. This is the default if a converter isn’t included in the expression.
 * `int` - Matches zero or any positive integer and returns an int. For example:/customer/<int:id>
 * `slug` - Matches any slug string consisting of ASCII letters or numbers, including the hyphen and underscore characters.
-* `uuid` - Matches a formatted UUID.  For example: 075194d3-6885-417e-a8a8-6c931e272f00 and returns a UUID instance.
+* `uuid` - Matches a formatted UUID.  For example: 075194d3-6885-417e-a8a8-6c931e272f00 and returns a [UUID](https://github.com/JangoBoogaloo/LearnDjango/issues/4) instance.
 * `path` - Matches any non-empty string and **includes** the path separator, '/'. 
 
 ## Query Parameter
