@@ -69,3 +69,5 @@ S2 => Ar1, Al2
 * One song can be sung/written/shared by one or more Artists as well.
 * One Song can be in many Albums sung/written by one or more Artists.
 * One Album contains many Songs sung/written by different Artists.
+
+⭐For `Ar2`, you have `S2` also belong (link) to `Ar1`, you can't delete `S2`, thus you can't delete `Ar2`
