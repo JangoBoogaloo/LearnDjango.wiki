@@ -14,9 +14,36 @@ class Vehicle(models.Model):
 ```
 
 ## CASCADE
-If the on_delete parameter is set to CASCADE, deleting the reference object will also delete the referred object. Suppose a vehicle belongs to a customer. `When the Customer is deleted, all the vehicles that reference the customer will be automatically deleted.`
+If the on_delete parameter is set to CASCADE, deleting the reference object will also delete the referred object. 
+
+Suppose a vehicle belongs to a customer. 
+
+`When the Customer is deleted, all the vehicles that reference the customer will be automatically deleted.`
 
 ## PROTECT
-The effect of the PROTECT option is the opposite of CASCADE. It prevents the deletion of a referenced objectif it has an object referencing it in the database. Suppose a vehicle belongs to a customer. 
+The effect of the PROTECT option is the opposite of CASCADE. It prevents the deletion of a referenced objectif it has an object referencing it in the database. 
+
+Suppose a vehicle belongs to a customer. 
 
 `If a customer has vehicles, it cannot be deleted.` It’s important to know that if you `forcefully delete the customer, Django raises the ProtectedError`.
+
+## RESTRICT
+The difference between PROTECT and RESTRICT is that `when you delete the referenced object, the on_delete option raises the RestrictedError`. 
+
+The deletion of the referenced object is allowed if it also references a different object that is being deleted in the same operation, but via a CASCADE relationship.
+
+### Example 
+
+Let’s use the example of an Artist model – a CASCADE relationship with an Album and Song model. The Artist model, in turn, has a RESTRICT relationship with the song model.
+
+```Python
+class Artist(models.Model): 
+    name = models.CharField(max_length=10) 
+
+class Album(models.Model): 
+    artist = models.ForeignKey(Artist, on_delete=models.CASCADE) 
+
+class Song(models.Model): 
+    artist = models.ForeignKey(Artist, on_delete=models.CASCADE) 
+    album = models.ForeignKey(Album, on_delete=models.RESTRICT) 
+```
