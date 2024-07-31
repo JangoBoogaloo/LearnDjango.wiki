@@ -53,9 +53,11 @@ class Song(models.Model):
 * Song: S1, S2
 
 Al1 => Ar1
+
 Al2 => Ar2
 
 S1 => Ar1, Al1
+
 S2 => Ar1, Al2
 
 [Explain](https://stackoverflow.com/a/72786412)
