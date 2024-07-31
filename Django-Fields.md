@@ -60,9 +60,9 @@ S1 => Ar1, Al1
 
 S2 => Ar1, Al2
 
-delete Ar1 => Success
+`delete Ar1 => Success`
 
-delete Ar2 => Restrict Error
+`delete Ar2 => Restrict Error`
 
 ### [Explain](https://stackoverflow.com/a/72786412)
 * S1 and S2 are from same Artist and different Albums from different Artists.
