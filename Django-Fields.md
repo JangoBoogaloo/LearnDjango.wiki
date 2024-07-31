@@ -47,3 +47,5 @@ class Song(models.Model):
     artist = models.ForeignKey(Artist, on_delete=models.CASCADE) 
     album = models.ForeignKey(Album, on_delete=models.RESTRICT) 
 ```
+
+[Explain](https://stackoverflow.com/a/72786412)
