@@ -48,4 +48,14 @@ class Song(models.Model):
     album = models.ForeignKey(Album, on_delete=models.RESTRICT) 
 ```
 
+* artist: Ar1, Ar1
+* album: Al1, Al2
+* Song: S1, S2
+
+Al1 => Ar1
+Al2 => Ar2
+
+S1 => Ar1, Al1
+S2 => Ar1, Al2
+
 [Explain](https://stackoverflow.com/a/72786412)
