@@ -24,3 +24,12 @@
 {% endfor %}
 </ul>
 ```
+
+## Filter
+```Django
+{{string|upper}}
+```
+
+```Django
+{{today_date|date:"Y-m-d"}}
+```
