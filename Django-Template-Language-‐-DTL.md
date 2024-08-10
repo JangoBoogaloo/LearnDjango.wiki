@@ -5,7 +5,7 @@
 `{% for item in menu %}`
 
 ### if
-```
+```Django
 {% if logged_in %}
 ...
 {% else %}
@@ -16,4 +16,11 @@
 
 
 ### for loop
-`{% for item in menu %}`
+
+```Django
+<ul>
+{% for item in menu %}
+ <li> {{ item.name}} {item.price}}</li>
+{% endfor %}
+</ul>
+```
