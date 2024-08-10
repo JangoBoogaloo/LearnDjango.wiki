@@ -33,3 +33,10 @@
 ```Django
 {{today_date|date:"Y-m-d"}}
 ```
+
+## Comments
+```Django
+{% comment "comment name" %}
+... your comment ...
+{% endcomment %}
+```
