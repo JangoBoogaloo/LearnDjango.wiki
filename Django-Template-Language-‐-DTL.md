@@ -20,7 +20,7 @@
 ```Django
 <ul>
 {% for item in menu %}
- <li> {{ item.name}} {item.price}}</li>
+  <li> {{ item.name}} {item.price}}</li>
 {% endfor %}
 </ul>
 ```
