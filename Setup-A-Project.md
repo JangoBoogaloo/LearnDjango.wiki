@@ -14,3 +14,5 @@ a user-defined function that’s called when Django’s URL dispatcher identifie
 ## models.py
 * Data, DB
 
+## Create an App
+`python -m django startapp app-name`
